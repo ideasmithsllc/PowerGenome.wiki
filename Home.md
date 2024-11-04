@@ -1,6 +1,6 @@
 # Creating the power_genome_settings.yaml
 
-## 1. model_regions
+## 1. model_regions and region_aggregations
 - [The PowerGenome wiki page](https://github.com/PowerGenome/PowerGenome/wiki/Creating-Model-Regions) does not list the options for model_regions, which (as of 24.11.03) are:
 ```python
 ['CN_AB', 'CN_BC', 'CN_MB', 'CN_NB', 'CN_NF', 'CN_NL', 'CN_NS', 'CN_ON', 'CN_PE', 'CN_PQ', 'CN_SK',
@@ -13,3 +13,4 @@
 'WECC_CO', 'WECC_ID', 'WECC_IID', 'WECC_MT', 'WECC_NM', 'WECC_NNV', 'WECC_PNW', 'WECC_SCE',
 'WECC_SNV', 'WECC_UT', 'WECC_WY', 'WEC_BANC', 'WEC_CALN', 'WEC_LADW', 'WEC_SDGE']
 ```
+It's not clear from the documentation if `region_aggregations` are required and what purpose they serve.
